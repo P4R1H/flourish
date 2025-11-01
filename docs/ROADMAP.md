@@ -4,12 +4,12 @@
 
 ### Day 1: Project Initialization
 - [x] Create project documentation
-- [ ] Initialize Expo project with TypeScript
-- [ ] Install core dependencies
-- [ ] Set up project structure (folders)
-- [ ] Configure TypeScript (strict mode)
-- [ ] Set up ESLint + Prettier
-- [ ] Create theme system (colors, typography, spacing)
+- [x] Initialize Expo project with TypeScript
+- [x] Install core dependencies
+- [x] Set up project structure (folders)
+- [x] Configure TypeScript (strict mode)
+- [x] Set up ESLint + Prettier
+- [x] Create theme system (colors, typography, spacing)
 - [ ] Implement dark mode toggle logic
 
 **Deliverables:**
@@ -23,7 +23,7 @@
 - [ ] Set up SQLite database
 - [ ] Create database service layer
 - [ ] Implement migration system
-- [ ] Create all TypeScript types/interfaces
+- [x] Create all TypeScript types/interfaces
 - [ ] Set up React Navigation (Bottom Tabs + Stack)
 - [ ] Create placeholder screens
 - [ ] Test navigation flow
